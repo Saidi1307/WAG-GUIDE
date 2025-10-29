@@ -1,0 +1,519 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 1.8rem;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+.lang-switcher {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.lang-btn {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.lang-btn:hover, .lang-btn.active {
+    background: #ffd700;
+    color: #1e3c72;
+}
+
+/* Hero Section */
+.hero {
+    margin-top: 70px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('WhatsApp Image 2025-10-29 at 14.05.26_cc5143a9.jpg') center/cover;
+    color: white;
+    padding: 8rem 2rem 6rem;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.cta-button {
+    background: #ffd700;
+    color: #1e3c72;
+    padding: 1rem 3rem;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 15px rgba(255,215,0,0.4);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255,215,0,0.6);
+}
+
+/* Country Selection */
+.country-section {
+    padding: 4rem 2rem;
+    background: #f8f9fa;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #1e3c72;
+}
+
+.country-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.country-card {
+   
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.country-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.country-flag {
+    height: 150px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.country-info {
+    padding: 1.5rem;
+}
+
+.country-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #1e3c72;
+}
+
+.country-info p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Services Section */
+.services-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.services-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Problems & Solutions */
+.problems-solutions {
+    padding: 4rem 2rem;
+    background: #f8f9fa;
+}
+
+.ps-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.ps-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ps-card h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #1e3c72;
+}
+
+.ps-item {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid #667eea;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.ps-item h4 {
+    color: #1e3c72;
+    margin-bottom: 0.5rem;
+}
+
+.ps-item p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Search Section */
+.search-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.search-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.search-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    color: white;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.search-btn {
+    background: #ffd700;
+    color: #1e3c72;
+    padding: 0.8rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s;
+    margin-top: auto;
+}
+
+.search-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Features */
+.features-section {
+    padding: 4rem 2rem;
+    background: #1e3c72;
+    color: white;
+}
+
+.features-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 2rem;
+}
+
+.feature-item .icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.feature-item h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Testimonials */
+.testimonials-section {
+    padding: 4rem 2rem;
+    background: white;
+}
+
+.testimonials-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial-card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.testimonial-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.testimonial-info h4 {
+    color: #1e3c72;
+}
+
+.testimonial-info p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.stars {
+    color: #ffd700;
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    background: #1e3c72;
+    color: white;
+    padding: 3rem 2rem 1rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    margin-bottom: 1rem;
+    color: #ffd700;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ffd700;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .ps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .search-form {
+        grid-template-columns: 1fr;
+    }
+}
+.country-flag1 {
+    height: 150px;
+    background-image: url('https://www.google.com/imgres?q=drapeau%20ouganda&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4e%2FFlag_of_Uganda.svg&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFlag_of_Uganda&docid=7w0QifeYGGQReM&tbnid=CRiVffAIJTtIVM&vet=12ahUKEwism8DawMmQAxVnzwIHHfJKOPQQM3oECBkQAA..i&w=900&h=600&hcb=2&ved=2ahUKEwism8DawMmQAxVnzwIHHfJKOPQQM3oECBkQAA');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.country-flag2 {
+    height: 150px;
+   background-image: url('https://www.google.com/imgres?q=drapeau%20kenya&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F49%2FFlag_of_Kenya.svg%2F2560px-Flag_of_Kenya.svg.png&imgrefurl=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FFichier%3AFlag_of_Kenya.svg&docid=pgLRfFrXHAkwoM&tbnid=vds5N6_OJR4PPM&vet=12ahUKEwj6pb3pw8mQAxUG4wIHHfooOjUQM3oECBIQAA..i&w=2560&h=1707&hcb=2&ved=2ahUKEwj6pb3pw8mQAxUG4wIHHfooOjUQM3oECBIQAA');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.country-flag3 {
+    height: 150px;
+    background-image: url('https://www.google.com/imgres?q=drapeau%20de%20zanie&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FFlag_of_Tanzania.svg&imgrefurl=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FDrapeau_de_la_Tanzanie&docid=9mQa-cotk3m0yM&tbnid=EdiAyK36ko2vZM&vet=12ahUKEwiCr-3ExMmQAxXU2gIHHYmjGk4QM3oECBkQAA..i&w=900&h=600&hcb=2&ved=2ahUKEwiCr-3ExMmQAxXU2gIHHYmjGk4QM3oECBkQAA');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.country-flag4 {
+    height: 150px;
+    background-image: url('https://www.google.com/imgres?q=drapeau%20de%20rwanda&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F17%2FFlag_of_Rwanda.svg&imgrefurl=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FDrapeau_du_Rwanda&docid=_DudNIDKknJytM&tbnid=iUg8p9FQK0tO9M&vet=12ahUKEwjJ65KpxMmQAxWqwAIHHShKJmIQM3oECBoQAA..i&w=900&h=600&hcb=2&ved=2ahUKEwjJ65KpxMmQAxWqwAIHHShKJmIQM3oECBoQAA');
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.country-flag5 {
+    height: 150px;
+   background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                url('https://www.google.com/imgres?q=drapeau%20de%20zanie&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FFlag_of_Tanzania.svg&imgrefurl=https%3A%2F%2Ffr.wikipedia.org%2Fwiki%2FDrapeau_de_la_Tanzanie&docid=9mQa-cotk3m0yM&tbnid=EdiAyK36ko2vZM&vet=12ahUKEwiCr-3ExMmQAxXU2gIHHYmjGk4QM3oECBkQAA..i&w=900&h=600&hcb=2&ved=2ahUKEwiCr-3ExMmQAxXU2gIHHYmjGk4QM3oECBkQAA') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+
+

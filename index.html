@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wageni Guide -Your reliable guide in Africa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+            
+            <!-- Dropdown Services -->
+            <li class="dropdown">
+                <a href="#" class="nav-link">🛎 Services ▾</a>
+                <div class="dropdown-menu">
+        
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <h1>Welcome to East Africa 🌍</h1>
+        <p>Your reliable guide to travel and settle serenely</p>
+        <button class="cta-button" onclick="document.querySelector('.search-section').scrollIntoView({behavior: 'smooth'})">
+         Discover our solutions   
+        </button>
+    </section>
+
+    <!-- Country Selection -->
+    <section class="country-section" id="pays">
+        <h2 class="section-title">Choose your destination country</h2>
+        <div class="country-grid">
+            <div class="country-card" onclick="selectCountry('u')">
+                <div class="country-flag"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Flag_of_Uganda.svg" alt="Ouganda" class="sticker"></div>
+                <div class="country-info">
+                    <h3 ><a href="https://saidi1307.github.io/WG/">Ouganda</a></h3>
+                    <p>The pearl of Africa - Kampala, Entebbe</p>
+                </div>
+            </div>
+            <div class="country-card" onclick="selectCountry('k')">
+                <div class="country-flag"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg" alt="Kenya" class="sticker"></div>
+                <div class="country-info">
+                    <h3>Kenya</h3>
+                    <p>Nairobi, Mombasa, Safari</p>
+                </div>
+            </div>
+            <div class="country-card" onclick="selectCountry('t')">
+                <div class="country-flag">    <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Flag_of_Tanzania.svg" alt="Tanzanie" class="sticker"></div>
+                <div class="country-info">
+                    <h3>Tanzanie</h3>
+                    <p>Dar es Salaam, Zanzibar, Kilimanjaro</p>
+                </div>
+            </div>
+            <div class="country-card" onclick="selectCountry('r')">
+                <div class="country-flag">    <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Flag_of_Rwanda.svg" alt="Rwanda" class="sticker"></div>
+                <div class="country-info">
+                    <h3>Rwanda</h3>
+                    <p>Kigali, Lac Kivu, Gorilles</p>
+                </div>
+            </div>
+            <div class="country-card" onclick="selectCountry('k')">
+                <div class="country-flag">   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg" alt="RDC" class="sticker"></div>
+                <div class="country-info">
+                    <h3>RD Congo</h3>
+                    <p>Kinshasa, Goma, Lubumbashi</p>
+                </div>
+            </div>
+            <div class="country-card" onclick="selectCountry('s')">
+                <div class="country-flag">   <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Flag_of_Somalia.svg" alt="Somalie" class="sticker"></div>
+                <div class="country-info">
+                    <h3>Somalie</h3>
+                    <p>Mogadiscio, Hargeisa</p>
+                </div>
+            </div>
+           
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏨</div>
+                <h3>Housing</h3>
+                <p>Book hotels and apartments check at the best prices</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚖</div>
+                <h3>Transport</h3>
+                <p>Safe taxis, car rental and public transport</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🍽</div>
+                <h3>Restaurants</h3>
+                <p>Discover the best local restaurants</p>
+            </div>
+            <div class="service-card">
+                <di class="service-icon">🛡</di>
+                <h3>security </h3>
+                <p>Safety tips and recommended areas</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛒</div>
+                <h3>Shopping</h3>
+                <p>Market guides with fair prices and anti-scam advice</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💱</div>
+                <h3>Change</h3>
+                <p>Real-time exchange rates and recommended offices</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search/Booking Section -->
+    <section class="search-section">
+        <h2 class="section-title">Booking now</h2>
+        <div class="search-container">
+            <form class="search-form" onsubmit="handleSearch(event)">
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <select id="service">
+                        <option>accomodation</option>
+                        <option>Transport</option>
+                        <option>Restaurant</option>
+                        <option>Activities</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="country">country</label>
+                    <select id="country">
+                        <option href="https://saidi1307.github.io/WG/">Ouganda</option>
+                        <option>Kenya</option>
+                        <option>Tanzanie</option>
+                        <option>Rwanda</option>
+                        <option>RD Congo</option>
+                        <option>Somalie</option>
+                        <option>Érythrée</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="city">Town</label>
+                    <input type="text" id="city" placeholder="Ex: Kampala">
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date">
+                </div>
+                <div class="form-group">
+                    <label>&nbsp;</label>
+                    <button type="submit" class="search-btn">🔍 RESEARCH</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Problems & Solutions -->
+    <section class="problems-solutions" id="problemes">
+        <h2 class="section-title">problems-solutions</h2>
+        <div class="ps-container">
+            <div class="ps-card">
+                <h3>❌ Currennt problems</h3>
+                <div class="ps-item">
+                    <h4>🎯 Tourist scam</h4>
+                    <p>inflated price, false guides ,false price</p>
+                </div>
+                <div class="ps-item">
+                    <h4>🗣 Language barrier </h4>
+                    <p>Difficulty communicating </p>
+                </div>
+                <div class="ps-item">
+                    <h4>🏠 unreliable Housing</h4>
+                    <p>Dangerous neighborhoods </p>
+                </div>
+                <div class="ps-item">
+                    <h4>🚗 complicated Transport </h4>
+                    <p>Do not recognise</p>
+                </div>
+                <div class="ps-item">
+                    <h4>💰 Exchange problem</h4>
+                    <p>Fraudulent rates, fake money</p>
+                </div>
+            </div>
+            <div class="ps-card">
+                <h3>✅ Our solutions</h3>
+                <div class="ps-item">
+                    <h4>✨ Prix transparents vérifiés</h4>
+                    <p>Tous nos tarifs sont contrôlés et affichés clairement</p>
+                </div>
+                <div class="ps-item">
+                    <h4>🌐 Support multilingue</h4>
+                    <p>Interface en français, anglais et swahili</p>
+                </div>
+                <div class="ps-item">
+                    <h4>🏅 Partenaires certifiés</h4>
+                    <p>Uniquement des établissements vérifiés et notés</p>
+                </div>
+                <div class="ps-item">
+                    <h4>📱 Application GPS intégrée</h4>
+                    <p>Navigation facile avec tarifs de transport standards</p>
+                </div>
+                <div class="ps-item">
+                    <h4>💱 Convertisseur temps réel</h4>
+                    <p>Taux officiels et bureaux de change recommandés</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features-section">
+        <h2 class="section-title"> Why Wageni Guide ?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="icon">⚡</div>
+                <h3>Réservation instantanée</h3>
+                <p>Confirmation immédiate de vos réservations</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💎</div>
+                <h3>Meilleurs prix garantis</h3>
+                <p>Prix locaux vérifiés, sans surcharge</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🛡</div>
+                <h3>Paiement sécurisé</h3>
+                <p>Transactions protégées et cryptées</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">📞</div>
+                <h3>Support 24/7</h3>
+                <p>Assistance en cas d'urgence à tout moment</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">⭐</div>
+                <h3>Avis authentiques</h3>
+                <p>Notes et commentaires vérifiés d'utilisateurs réels</p>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🗺</div>
+                <h3>Guides locaux</h3>
+                <p>Conseils pratiques de résidents et experts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="avatar">M</div>
+                    <div class="testimonial-info">
+                        <h4>Marie Dubois</h4>
+                        <p>Française à Kampala</p>
+                    </div>
+                </div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Grâce à Wageni Guide, j'ai évité toutes les arnaques courantes. Les prix affichés correspondent exactement à ce que j'ai payé. Excellent service !"</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="avatar">J</div>
+                    <div class="testimonial-info">
+                        <h4>Jean Kabongo</h4>
+                        <p>Congolais à Nairobi</p>
+                    </div>
+                </div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Application indispensable ! J'ai trouvé un logement sûr et abordable en 2 jours. Le support client est vraiment réactif."</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-header">
+                    <div class="avatar">S</div>
+                    <div class="testimonial-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>Américaine à Kigali</p>
+                    </div>
+                </div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"La section sécurité m'a beaucoup aidée à choisir les bons quartiers. Je me sens en confiance grâce aux informations précises."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Wageni Guide</h3>
+                <p>Votre compagnon de confiance pour voyager et vivre en Afrique de l'Est.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">Logement</a></li>
+                    <li><a href="#">Transport</a></li>
+                    <li><a href="#">Restaurants</a></li>
+                    <li><a href="#">Activités</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Pays</h3>
+                <ul>
+                    <li><a href="https://saidi1307.github.io/WG/">Ouganda</a></li>
+                    <li><a href="#">Kenya</a></li>
+                    <li><a href="#">Tanzanie</a></li>
+                    <li><a href="#">Rwanda</a></li>
+                    <li><a href="#">RD Congo</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>📧 contact@wageniguide.com</li>
+                    <li>📱 +256 700 000 000</li>
+                    <li>🌐 www.wageniguide.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wageni Guide. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo">
+            <span>🌍</span>
+            <span>Wageni Guide</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#accueil" data-translate="nav_accueil">home</a></li>
+            <li><a href="#pays" data-translate="nav_pays">countries </a></li>
+            <li><a href="#services" data-translate="nav_services">Services</a></li>
+            <li><a href="#problemes" data-translate="nav_problemes">Problèmes & Solutions</a></li>
+            <li><a href="#contact" data-translate="nav_contact">Contact</a></li>
+            <li><a href="about.html" data-translate="nav_propos">about</a></li>
+        </ul>
+        <div class="lang-switcher">
+            <button class="lang-btn" onclick="setLanguage('sw')">SW</button>
+            <button class="lang-btn active" onclick="setLanguage('fr')">FR</button>
+            <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+        </div>
+    </div>
+</nav>
+
+
+
+
+
+
+
+
+</form>
+<script src="main.js"></script>
+</section>

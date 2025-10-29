@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats - Wageni Guide</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="resultats.css">
+</head>
+<body>
+    <!-- Navigation (même que index.html) -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <span>🌍</span>
+                <span><a href="../index.html" style="color: white; text-decoration: none;">Wageni Guide</a></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html#accueil">Accueil</a></li>
+                <li><a href="../index.html#pays">Pays</a></li>
+                <li><a href="../index.html#services">Services</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="lang-switcher">
+                <button class="lang-btn" onclick="setLanguage('sw')">SW</button>
+                <button class="lang-btn active" onclick="setLanguage('fr')">FR</button>
+                <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Résultats -->
+    <section class="results-section">
+        <div class="results-container">
+            <!-- Barre de filtres -->
+            <aside class="filters-sidebar">
+                <h3>🔍 Filtres</h3>
+                
+                <div class="filter-group">
+                    <h4>Prix par nuit</h4>
+                    <input type="range" min="10" max="500" value="250" id="price-range">
+                    <p>$<span id="price-value">10</span> - $500</p>
+                </div>
+
+                <div class="filter-group">
+                    <h4>⭐ Note</h4>
+                    <label><input type="checkbox"> 5 étoiles</label>
+                    <label><input type="checkbox"> 4 étoiles et +</label>
+                    <label><input type="checkbox"> 3 étoiles et +</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>🏨 Type</h4>
+                    <label><input type="checkbox"> Hôtel</label>
+                    <label><input type="checkbox"> Appartement</label>
+                    <label><input type="checkbox"> Maison d'hôtes</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>✨ Équipements</h4>
+                    <label><input type="checkbox"> WiFi gratuit</label>
+                    <label><input type="checkbox"> Piscine</label>
+                    <label><input type="checkbox"> Parking</label>
+                    <label><input type="checkbox"> Restaurant</label>
+                </div>
+
+                <button class="apply-filters-btn">Appliquer les filtres</button>
+            </aside>
+
+            <!-- Liste des résultats -->
+            <div class="results-list">
+                <div class="results-header">
+                    <h2>47 logements à Kampala, Ouganda</h2>
+                    <select class="sort-select">
+                        <option>Recommandés</option>
+                        <option>Prix croissant</option>
+                        <option>Prix décroissant</option>
+                        <option>Meilleures notes</option>
+                    </select>
+                </div>
+
+                <!-- Carte de résultat 1 -->
+                <div class="result-card">
+                    <div class="result-image">
+                        <img src="../images/hotel-placeholder.jpg" alt="Hôtel" onerror="this.src='https://via.placeholder.com/300x200?text=Hotel'">
+                        <span class="verified-badge">✓ Vérifié</span>
+                    </div>
+                    <div class="result-info">
+                        <div class="result-header">
+                            <h3>Kampala Serena Hotel</h3>
+                            <div class="result-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-number">9.2</span>
+                            </div>
+                        </div>
+                        <p class="result-location">📍 Kampala Hill, Centre-ville</p>
+                        <p class="result-description">Hôtel 5 étoiles avec vue panoramique sur la ville. WiFi gratuit, piscine, restaurant gastronomique.</p>
+                        <div class="result-features">
+                            <span class="feature">🏊 Piscine</span>
+                            <span class="feature">📶 WiFi</span>
+                            <span class="feature">🍽 Restaurant</span>
+                            <span class="feature">🚗 Parking</span>
+                        </div>
+                        <div class="result-footer">
+                            <div class="result-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">$150</span>
+                                <span class="price-period">/nuit</span>
+                            </div>
+                            <button class="view-details-btn" onclick="window.location.href='details.html?id=1'">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte de résultat 2 -->
+                <div class="result-card">
+                    <div class="result-image">
+                        <img src="https://via.placeholder.com/300x200?text=Hotel+2" alt="Hôtel">
+                    </div>
+                    <div class="result-info">
+                        <div class="result-header">
+                            <h3>Sheraton Kampala Hotel</h3>
+                            <div class="result-rating">
+                                <span class="stars">⭐⭐⭐⭐</span>
+                                <span class="rating-number">8.5</span>
+                            </div>
+                        </div>
+                        <p class="result-location">📍 Nakasero, Quartier d'affaires</p>
+                        <p class="result-description">Hôtel moderne au cœur du quartier d'affaires. Idéal pour les voyageurs d'affaires.</p>
+                        <div class="result-features">
+                            <span class="feature">🏋 Gym</span>
+                            <span class="feature">📶 WiFi</span>
+                            <span class="feature">🍽 Restaurant</span>
+                        </div>
+                        <div class="result-footer">
+                            <div class="result-price">
+                                <span class="price-label">À partir de</span>
+                                <span class="price-amount">$120</span>
+                                <span class="price-period">/nuit</span>
+                            </div>
+                            <button class="view-details-btn" onclick="window.location.href='details.html?id=2'">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte de résultat 3 -->
+                <div class="result-card">
+                    <div class="result-image">
+                        <img src="https://via.placeholder.com/300x200?text=Hotel+3" alt="Hôtel">
+                        <span class="promo-badge">-20% 🔥</span>
+                    </div>
+                    <div class="result-info">
+                        <div class="result-header">
+                            <h3>Protea Hotel by Marriott</h3>
+                            <div class="result-rating">
+                                <span class="stars">⭐⭐⭐⭐</span>
+                                <span class="rating-number">8.8</span>
+                            </div>
+                        </div>
+                        <p class="result-location">📍 Entebbe Road</p>
+                        <p class="result-description">Excellent rapport qualité-prix. Proche de l'aéroport. Navette gratuite.</p>
+                        <div class="result-features">
+                            <span class="feature">✈ Navette aéroport</span>
+                            <span class="feature">📶 WiFi</span>
+                            <span class="feature">🅿 Parking gratuit</span>
+                        </div>
+                        <div class="result-footer">
+                            <div class="result-price">
+                                <span class="old-price">$100</span>
+                                <span class="price-amount">$80</span>
+                                <span class="price-period">/nuit</span>
+                            </div>
+                            <button class="view-details-btn" onclick="window.location.href='details.html?id=3'">Voir détails</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">4</button>
+                    <button class="page-btn">Suivant →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+    <script src="resultat.js"></script>
+</body>
+</html>
